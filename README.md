@@ -1,6 +1,4 @@
-# 🏥 Hospital Patient Analytics Dashboard
-
-![Dashboard Preview](Screenshot 2026-06-24 225020.png)
+# 🏥 Hospital Patient Analytics Dashbord
 
 ## 📌 Project Overview
 A professional Power BI dashboard built to analyze hospital operations, patient demographics, admissions, billing performance, medical conditions, insurance providers, and yearly trends. The dashboard enables healthcare administrators to monitor KPIs and make data-driven decisions.
